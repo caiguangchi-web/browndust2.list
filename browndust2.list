@@ -1,0 +1,22 @@
+# Brown Dust 2 游戏分流规则
+# 作者: 光驰蔡（生成 by ChatGPT）
+# 更新时间: 2025-11-11
+
+# 游戏主域名
+DOMAIN-SUFFIX,browndust2.com
+
+# 发行商 Smilegate 相关服务
+DOMAIN-SUFFIX,smilegatemegaport.com
+DOMAIN-SUFFIX,smilegate.com
+DOMAIN-SUFFIX,smilegateservice.com
+
+# 一些可能用于 CDN 与更新的域名
+DOMAIN-SUFFIX,akamaized.net
+DOMAIN-SUFFIX,amazonaws.com
+DOMAIN-SUFFIX,googleapis.com
+
+# 如果游戏走 Google 登录或内购，可加上以下域名
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,playfabapi.com
+
+# END
