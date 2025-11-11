@@ -1,0 +1,8 @@
+# Brown Dust 2 - Game Traffic Rules (棕色尘埃 2)
+DOMAIN-SUFFIX,browndust2.com,PROXY
+DOMAIN-SUFFIX,another-example-domain.com,DIRECT
+
+# 可选订阅URL（假设你提供一个订阅更新链接）
+# URL-UPDATE-START
+https://example.com/browndust2_rules.conf
+# URL-UPDATE-END
